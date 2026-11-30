@@ -1647,6 +1647,37 @@
       "reading_priority": null,
       "coverage": "targeted-full-text",
       "category": "Objectives, reliability, and diagnostics"
+    },
+    {
+      "id": "2610.04272",
+      "title": "Rethinking Self-Distillation for Multi-Teacher Capability Merging",
+      "label": "Rethinking Multi-Teacher SD",
+      "authors": [
+        "Xie, Roy",
+        "Friedman, Dan",
+        "Nan, Feng",
+        "Huang, Yukun",
+        "Xu, Zhichao",
+        "Zhang, Chengjiu",
+        "Xu, Jun",
+        "Faruqui, Manaal",
+        "Rathod, Vivek",
+        "Dhingra, Bhuwan"
+      ],
+      "first_submitted": "2026-10-03",
+      "url": "https://arxiv.org/abs/2610.04272",
+      "summary": "Controlled multi-teacher self-distillation comparison of SFT, Soft-KD, teacher-prefix Offline-MOPD, and full-rollout MOPD from white-box same-base RL expert teachers across two setups (MIA, Agent³), four models, and eleven benchmarks. All four objectives achieve nearly identical accuracy while MOPD uses 14.8–23.1× SFT's GPU-hours; findings are scoped to same-base expert merging and also benchmark 11 training-free weight-merging methods.",
+      "scope": "Adjacent OPD diagnosis",
+      "pdf_url": "https://arxiv.org/pdf/2610.04272",
+      "code_url": null,
+      "related_ids": [
+        "2605.11182",
+        "2607.13399",
+        "2604.13010"
+      ],
+      "reading_priority": null,
+      "coverage": "targeted-full-text",
+      "category": "Related OPD and harness work"
     }
   ]
 }
