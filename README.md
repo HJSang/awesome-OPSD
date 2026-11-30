@@ -2,11 +2,11 @@
 
 **A curated reading list of on-policy self-distillation for language models and agents.**
 
-![Papers](https://img.shields.io/badge/papers-60-087b74) ![Code](https://img.shields.io/badge/linked_code_repositories-31-376ba0) ![Updated](https://img.shields.io/badge/updated-2026--10--07-555)
+![Papers](https://img.shields.io/badge/papers-61-087b74) ![Code](https://img.shields.io/badge/linked_code_repositories-31-376ba0) ![Updated](https://img.shields.io/badge/updated-2026--10--07-555)
 
 Papers, code, and concise method annotations covering self-teacher construction, privileged context, reasoning stability, label-free learning, and multi-turn agents. Related OPD and harness work is labeled separately.
 
-**Current coverage:** 60 papers, including 58 first submitted from **2026-04-06 through 2026-10-06**, plus foundational papers as earlier background. Dates refer to the **first arXiv submission**, not the latest revision or conference appearance.
+**Current coverage:** 61 papers, including 59 first submitted from **2026-04-06 through 2026-10-06**, plus foundational papers as earlier background. Dates refer to the **first arXiv submission**, not the latest revision or conference appearance.
 
 [Paper data](data/papers.json) · [BibTeX](papers.bib) · [Contributing](CONTRIBUTING.md)
 
@@ -38,7 +38,7 @@ This diagram describes the common privileged-context recipe. Some listed methods
 - [Agents, skills, and harness self-distillation](#agents-skills-and-harness-self-distillation) (9)
 - [Attention, representations, and latent context](#attention-representations-and-latent-context) (3)
 - [Context and domain extensions](#context-and-domain-extensions) (4)
-- [Related OPD and harness work](#related-opd-and-harness-work) (8)
+- [Related OPD and harness work](#related-opd-and-harness-work) (9)
 - [Curation notes](#curation-notes)
 
 ## Suggested reading paths
@@ -163,6 +163,7 @@ Useful comparisons that do not share the complete OPSD setup. This section inclu
 
 | First submitted | Paper | Method / connection | Code |
 | --- | --- | --- | --- |
+| 2026-10-03 | **Rethinking Multi-Teacher SD**<br>[Rethinking Self-Distillation for Multi-Teacher Capability Merging](https://arxiv.org/abs/2610.04272) · [PDF](https://arxiv.org/pdf/2610.04272) | Controlled multi-teacher self-distillation comparison of SFT, Soft-KD, teacher-prefix Offline-MOPD, and full-rollout MOPD from white-box same-base RL expert teachers across two setups (MIA, Agent³), four models, and eleven benchmarks. All four objectives achieve nearly identical accuracy while MOPD uses 14.8–23.1× SFT's GPU-hours; findings are scoped to same-base expert merging and also benchmark 11 training-free weight-merging methods. | — |
 | 2026-10-02 | **HAD**<br>[Harness-Aware Distillation for Small Language Model Agents](https://arxiv.org/abs/2610.02858) · [PDF](https://arxiv.org/pdf/2610.02858) | Distills a larger teacher into a smaller agent that retains the same harness. Adds an action preference from teacher responses with versus without harness information and rejects invalid preferences. Its deployment premise differs from removing the harness. | — |
 | 2026-09-21 | **Harness-Zero**<br>[Harness-Zero: Harness Distillation via Agent-as-Harness](https://arxiv.org/abs/2609.24974) · [PDF](https://arxiv.org/pdf/2609.24974) | A harnessing agent reviews and corrects student proposals to collect trajectories, followed by SFT. It transfers behavior from an evolved harness to a fixed target harness, rather than matching privileged teacher token distributions in an OPSD loop. | [Code](https://github.com/metaevo-ai/harness-zero) |
 | 2026-07-29 | **DREvo**<br>[DREvo: Distilling Recalibrated Historical Experience for Harness Self-Evolution](https://arxiv.org/abs/2607.26722) · [PDF](https://arxiv.org/pdf/2607.26722) | Reassesses historical evidence and turns it into search guidance for harness changes. The optimized artifact is the harness, so its use of 'distillation' should not be confused with OPSD updates to model weights. | — |
